@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Notebook/colab exports
+wattsmain.ipynb - Colab.html
+wattsmain.ipynb - Colab_files/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Keep only necessary artifacts and ignore temp demos
+artifacts/batch_input_demo.csv
+artifacts/batch_predictions_demo.csv

@@ -1,0 +1,38 @@
+{
+  "top_zones_by_average_load_mw": {
+    "PJME": {
+      "avg_mw": 32080.22,
+      "peak_mw": 62009.0,
+      "min_mw": 14544.0
+    },
+    "PJM_Load": {
+      "avg_mw": 29766.43,
+      "peak_mw": 54030.0,
+      "min_mw": 17461.0
+    },
+    "AEP": {
+      "avg_mw": 15499.51,
+      "peak_mw": 25695.0,
+      "min_mw": 9581.0
+    },
+    "NI": {
+      "avg_mw": 11701.68,
+      "peak_mw": 23631.0,
+      "min_mw": 7003.0
+    },
+    "COMED": {
+      "avg_mw": 11420.15,
+      "peak_mw": 23753.0,
+      "min_mw": 7237.0
+    }
+  },
+  "top_3_peak_hours_global": {
+    "19": 12581.38,
+    "18": 12541.74,
+    "20": 12487.78
+  },
+  "global_datetime_range": {
+    "start": "1998-04-01 01:00:00",
+    "end": "2018-08-03 00:00:00"
+  }
+}

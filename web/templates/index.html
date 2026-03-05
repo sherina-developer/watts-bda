@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WATTS Energy Forecast</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>WATTS Smart Energy Forecast</h1>
+      <p>Predict load, classify demand, and optimize daily usage hours.</p>
+    </header>
+
+    <main class="container">
+      <section class="grid metrics" id="metrics"></section>
+
+      <section class="card">
+        <h2>Single Prediction</h2>
+        <div class="form-row">
+          <label for="zone">Zone</label>
+          <select id="zone"></select>
+        </div>
+        <div class="form-row">
+          <label for="datetime">Datetime</label>
+          <input id="datetime" type="datetime-local" />
+        </div>
+        <button id="predictBtn">Predict</button>
+        <pre id="predictResult" class="result"></pre>
+      </section>
+
+      <section class="card">
+        <h2>Daily Optimizer</h2>
+        <div class="form-row">
+          <label for="optZone">Zone</label>
+          <select id="optZone"></select>
+        </div>
+        <div class="form-row">
+          <label for="optDate">Date</label>
+          <input id="optDate" type="date" />
+        </div>
+        <button id="optBtn">Suggest Best Hours</button>
+        <div id="optResult" class="result"></div>
+      </section>
+
+      <section class="card">
+        <h2>Project Visualizations</h2>
+        <div class="gallery">
+          <img src="/plots/overall_trend.png" alt="Overall trend" />
+          <img src="/plots/hourly_profile.png" alt="Hourly profile" />
+          <img src="/plots/day_hour_heatmap.png" alt="Heatmap" />
+          <img src="/plots/monthly_seasonality_top5.png" alt="Seasonality" />
+          <img src="/plots/actual_vs_predicted.png" alt="Actual vs Predicted" />
+          <img src="/plots/residual_distribution.png" alt="Residuals" />
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
